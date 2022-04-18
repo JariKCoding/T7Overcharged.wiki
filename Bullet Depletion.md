@@ -4,7 +4,9 @@
 
 In Call of Duty games after Black Ops 3 you can see that on the viewmodel of the weapon the amount of bullets that are visible are actually the right amount. In older games you can see that all bullets are visible, no matter how many bullets you have left. This modification will also make this possible for Black Ops 3.
 
-![Video of bullet depletion](https://gfycat.com/happyamusedalbatross.gif)
+![happyamusedalbatross.gif](https://gfycat.com/happyamusedalbatross)
+
+<div style='position:relative; padding-bottom:calc(56.25% + 44px)'><iframe src='https://gfycat.com/ifr/HappyAmusedAlbatross' frameborder='0' scrolling='no' width='100%' height='100%' style='position:absolute;top:0;left:0;' allowfullscreen></iframe></div>
 
 ## Setup
 
